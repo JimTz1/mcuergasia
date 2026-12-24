@@ -1,31 +1,26 @@
-# MCU Archive — school project
+# Tziaphas — MCU Archive
 
-A three-page, dark cinematic fan-made website about the Marvel Cinematic Universe.
+This folder contains the three-page MCU school project.
 
-## Pages
-- `index.html` — home page and introduction.
-- `reviews.html` — searchable movie-poster gallery with release years and trailer-search links.
-- `media.html` — embedded YouTube trailer, local video, MCU timeline, table, audio, and expandable information.
-
-## Project folders
-- `css/style.css` — shared external stylesheet.
-- `img/` — project images.
-- `sounds/` — audio file.
-- `video/` — local video file.
-- `js/movies.js` — movie data, poster thumbnails, search, and trailer links.
+- `index.html` — Home page and introduction
+- `reviews.html` — searchable movie gallery with film-specific poster lookups and YouTube trailer embeds/links
+- `media.html` — embedded YouTube trailers, MCU timeline, facts table, lists and expandable text
+- `css/style.css` — external stylesheet
+- `js/movies.js` — movie data, poster matching and search
 
 ## Assignment checklist
-- Three CSS methods: external stylesheet on every page, internal `<style>` blocks, and an inline `style` attribute on the home page heading.
-- Numbered and unnumbered lists: timeline and feature/checklist lists.
-- Table: MCU facts on the Media & Timeline page.
-- Navigation at the top of every page and external links to Marvel and YouTube.
-- Show/hide text: expandable `<details>` sections.
-- Images: project artwork and movie poster thumbnails.
-- Video: local `video/intro.mp4` player and embedded YouTube trailer.
-- Three linked pages with responsive styling.
+- Three connected HTML pages with navigation
+- CSS: external stylesheet, internal style blocks and inline style attribute
+- Numbered and unnumbered lists
+- Table with MCU facts
+- Top navigation on all pages and external hyperlinks
+- Expandable show/hide text using details/summary
+- Images and a movie poster gallery
+- YouTube video embeds that play on the website
+- Responsive layout
 
-## How to view
-Open `index.html` in a browser. For best results, use a small local web server so the movie poster requests can load consistently. Poster thumbnails are requested from Wikipedia's public article-summary service; if a thumbnail is unavailable, the movie card keeps a text fallback.
+## Important note about YouTube videos
+The trailers are embedded from YouTube. They play on the website, but the video files remain hosted by YouTube and are not saved in this GitHub repository. Downloading and re-uploading copyrighted movie trailers is not appropriate; embedding the official YouTube player is the correct approach.
 
-## Short oral presentation
-“My website is called MCU Archive. It has three pages: Home, Movies, and Media & Timeline. I used an external CSS file for the shared design, internal CSS for page-specific styling, and inline CSS on the home page heading. The Movies page displays the MCU films with poster thumbnails, release years, a search box, and trailer links. The Media page includes a local video from the video folder, an embedded trailer, an audio file, a table, lists, and expandable information. The navigation menu connects all pages, and the layout adapts to mobile screens.”
+## Oral presentation
+“My website is called MCU Archive. It has three pages: Home, Movies, and Media & Timeline. I used external, internal and inline CSS. The Movies page displays film posters, release years, a search feature and YouTube trailer links and embedded players. The Media page includes several embedded trailers, a timeline, a table, lists and expandable information. The navigation menu connects the pages, and the website adapts to mobile screens.”
