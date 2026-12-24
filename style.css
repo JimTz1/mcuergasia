@@ -1,0 +1,16 @@
+body { margin: 0; background: #12172b; color: #eef0f7; font-family: Verdana, sans-serif; line-height: 1.6; }
+nav { background: #b3202f; padding: 14px; text-align: center; position: sticky; top: 0; }
+nav a { color: white; font-weight: bold; margin: 0 12px; text-decoration: none; display: inline-block; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 800px; margin: auto; padding: 16px; }
+a { color: #f2c14e; }
+h2 { color: #7fd4d9; }
+img, video, iframe { width: 100%; margin: 12px 0; border-radius: 8px; border: 0; }
+iframe { aspect-ratio: 16 / 9; }
+ol li { background: #1d2440; margin: 6px 0; padding: 6px 10px; border-left: 4px solid #f2c14e; }
+article { border-bottom: 1px solid #3a446b; padding-bottom: 16px; }
+.stars { color: #f2c14e; font-size: 1.4em; }
+button { background: #f2c14e; color: #12172b; border: 0; padding: 8px 14px; border-radius: 6px; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #3a446b; padding: 8px; text-align: left; }
+th { background: #b3202f; }
