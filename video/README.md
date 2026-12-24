@@ -1,3 +1,3 @@
 # Video
 
-The existing intro.mp4 video file is currently in the repository root and is played by media.html. This folder is reserved for additional video assets. Keep the existing file in place unless you also update the video source path.
+The existing intro.mp4 video file is stored in this folder and is played by media.html. This folder is reserved for additional video assets. The media page already points to this folder.
