@@ -1,0 +1,1 @@
+Reserved folder for a locally stored video file required by the assignment. The current trailers are embedded from YouTube and are not stored locally.

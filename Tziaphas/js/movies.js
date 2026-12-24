@@ -67,5 +67,5 @@ function render(list){
   card.append(posterLink,info);grid.append(card);
  });
 }
-search.addEventListener('input',()=>{const q=search.value.toLowerCase().trim();render(films.filter(([title,year])=>title.toLowerCase().includes(q)||String(year).includes(q)));});
+if(search)search.addEventListener('input',()=>{const q=search.value.toLowerCase().trim();render(films.filter(([title,year])=>title.toLowerCase().includes(q)||String(year).includes(q)));});
 if(grid)render(films);
