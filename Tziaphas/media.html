@@ -7,6 +7,16 @@
 .trailer-card h3{font:800 clamp(32px,5vw,52px)/1.08 'Barlow Condensed',Impact,sans-serif;margin:0 0 28px;color:#f4f6fa}
 .trailer-card iframe,.trailer-card video{display:block;width:100%;max-width:none;aspect-ratio:16/9;height:auto;border:0;background:#000}
 @media(max-width:600px){.trailer-list{padding-left:24px}.trailer-list>li{padding-left:6px;margin-bottom:28px}.trailer-card{padding:18px}.trailer-card h3{font-size:clamp(28px,8vw,40px);margin-bottom:18px}}
+
+/* On phones, let the trailer player use almost the full screen width. */
+@media(max-width:600px){
+ .page-wrap{width:100%;max-width:none;padding-left:10px;padding-right:10px}
+ .trailer-list{width:100%;max-width:none;margin:28px 0;padding-left:25px;padding-right:0}
+ .trailer-list>li{padding-left:4px}
+ .trailer-card{width:calc(100vw - 49px);max-width:none;margin-left:0;margin-right:0;padding:12px}
+ .trailer-card iframe,.trailer-card video{width:100%;max-width:none;aspect-ratio:16/9;height:auto}
+ .trailer-card h3{font-size:clamp(30px,8.5vw,42px);line-height:1.04;margin-bottom:16px}
+}
 </style></head>
 <body><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MCU <span class="brand-muted">ARCHIVE</span></span></a><nav class="main-nav"><a href="index.html">Home</a><a href="reviews.html">Movies</a><a class="active" href="media.html">Media &amp; Timeline</a><a href="https://www.marvel.com/movies" target="_blank" rel="noopener">Marvel ↗</a></nav></header>
 <main class="page-wrap"><section class="media-hero"><p class="eyebrow">WATCH · EXPLORE</p><h1>THE MCU<br><span>IN MOTION.</span></h1><p class="lead">Watch MCU film trailers in chronological release order, then explore the timeline of the cinematic universe.</p></section>
