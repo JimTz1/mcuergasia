@@ -6,4 +6,23 @@
 <section class="section intro-grid" id="discover"><div><p class="eyebrow">THE BIG PICTURE</p><h2>A story bigger<br>than one hero.</h2></div><div><p class="lead">The Marvel Cinematic Universe brings together superheroes, worlds, and timelines in one shared film universe.</p><p class="muted">From the first Iron Man film to team-ups that changed the universe, every story adds another piece to the puzzle.</p><a class="arrow-link" href="media.html">Explore the timeline <span>→</span></a></div></section>
 <section class="feature-band"><div class="feature-number">01</div><div><p class="eyebrow">START YOUR JOURNEY</p><h2>Find your next<br>favorite film.</h2><p class="muted">Browse movie posters, release years, and trailer links in the movie collection.</p><a class="btn btn-outline" href="reviews.html">View movie guide</a></div><div class="feature-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="arc-reactor">✦</div></div></section>
 <section class="section quick-facts"><p class="eyebrow">THE ESSENTIALS</p><h2>Inside the universe</h2><ul class="styled-list"><li>Films featuring heroes with different powers and personalities.</li><li>Stories connected through characters, places, and events.</li><li>Team-ups, cosmic adventures, and alternate realities.</li></ul><p class="muted">The MCU began with <strong>Iron Man (2008)</strong> and continues to grow.</p></section></main>
-<footer><span>© 2026 MCU ARCHIVE · FAN-MADE SCHOOL PROJECT</span><span>NOT AFFILIATED WITH MARVEL STUDIOS</span></footer></body></html>
+<footer><span>© 2026 MCU ARCHIVE · FAN-MADE SCHOOL PROJECT</span><span>NOT AFFILIATED WITH MARVEL STUDIOS</span></footer><script>
+/* Select a layout class from viewport size and input capabilities only. */
+(function(){
+ const root=document.documentElement;
+ function updateDeviceLayout(){
+  const width=root.clientWidth;
+  const coarse=window.matchMedia('(pointer: coarse)').matches;
+  const noHover=window.matchMedia('(hover: none)').matches;
+  let kind='desktop';
+  if(width<=600)kind='mobile';
+  else if(width<=900||(width<=1024&&coarse))kind='tablet';
+  else if(width>=1600&&noHover)kind='tv';
+  root.dataset.device=kind;
+  root.dataset.input=coarse?'touch-or-remote':'pointer';
+ }
+ updateDeviceLayout();
+ window.addEventListener('resize',updateDeviceLayout,{passive:true});
+ window.matchMedia('(pointer: coarse)').addEventListener?.('change',updateDeviceLayout);
+})();
+</script></body></html>

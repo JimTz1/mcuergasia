@@ -50,4 +50,23 @@
 <li class="epilogi"><span class="secret-title">Avengers: Infinity War (2018)</span><div><p>The story follows the Avengers and their allies as they face Thanos and the Infinity Stones.</p><span class="secret-source">MCU film · Infinity Saga</span></div></li>
 <li class="epilogi"><span class="secret-title">Avengers: Endgame (2019)</span><div><p>The film concludes the Infinity Saga storyline that began with the earlier MCU films.</p><span class="secret-source">MCU film · Infinity Saga</span></div></li>
 </ol><p><a class="arrow-link" href="https://www.marvel.com/movies" target="_blank" rel="noopener">Visit the official Marvel movie website ↗</a></p></section></main>
-<footer><span>© 2026 MCU ARCHIVE · FAN-MADE SCHOOL PROJECT</span><span>NOT AFFILIATED WITH MARVEL STUDIOS</span></footer></body></html>
+<footer><span>© 2026 MCU ARCHIVE · FAN-MADE SCHOOL PROJECT</span><span>NOT AFFILIATED WITH MARVEL STUDIOS</span></footer><script>
+/* Select a layout class from viewport size and input capabilities only. */
+(function(){
+ const root=document.documentElement;
+ function updateDeviceLayout(){
+  const width=root.clientWidth;
+  const coarse=window.matchMedia('(pointer: coarse)').matches;
+  const noHover=window.matchMedia('(hover: none)').matches;
+  let kind='desktop';
+  if(width<=600)kind='mobile';
+  else if(width<=900||(width<=1024&&coarse))kind='tablet';
+  else if(width>=1600&&noHover)kind='tv';
+  root.dataset.device=kind;
+  root.dataset.input=coarse?'touch-or-remote':'pointer';
+ }
+ updateDeviceLayout();
+ window.addEventListener('resize',updateDeviceLayout,{passive:true});
+ window.matchMedia('(pointer: coarse)').addEventListener?.('change',updateDeviceLayout);
+})();
+</script></body></html>

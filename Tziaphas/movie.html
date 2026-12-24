@@ -4,4 +4,23 @@
 <main class="page-wrap movie-detail-page"><a class="back-link" href="reviews.html">← BACK TO ALL MOVIES</a><p class="eyebrow">MOVIE FILE</p><h1 id="movie-title" class="detail-title">Loading movie…</h1><p id="movie-year" class="detail-year"></p>
 <div class="detail-layout"><div><div class="detail-poster" id="detail-poster"><div class="poster-fallback">MCU</div></div></div><div class="detail-main"><section><p class="eyebrow">SYNOPSIS</p><p id="movie-description" class="lead">Loading the movie description…</p></section><section class="detail-section"><p class="eyebrow">TRAILER</p><div id="movie-trailer" class="detail-trailer"></div></section><section class="detail-section"><p class="eyebrow">RELEASE DATE</p><p id="movie-release" class="detail-value">Loading…</p></section><section class="detail-section"><p class="eyebrow">CAST</p><p class="cast-note">Principal cast credited in the film information source:</p><ul id="movie-cast" class="cast-list"><li>Loading cast information…</li></ul></section><p id="source-note" class="tiny-note">Film information is retrieved from Wikipedia. Cast lists show the principal credited cast, not every background performer or uncredited extra.</p></div></div>
 <section class="faq"><ol class="secret-list"><li class="epilogi"><span class="secret-title">Official Marvel information</span><div><p>Open Marvel's official movie collection for more information about MCU films.</p><a id="official-link" href="https://www.marvel.com/movies" target="_blank" rel="noopener">Visit Marvel's movie website ↗</a></div></li></ol></section></main>
-<footer><span>© 2026 MCU ARCHIVE · FAN-MADE SCHOOL PROJECT</span><span>TRAILERS STREAM FROM YOUTUBE · FILM INFO: WIKIPEDIA</span></footer><script src="js/movies.js"></script><script src="js/movie-page.js"></script></body></html>
+<footer><span>© 2026 MCU ARCHIVE · FAN-MADE SCHOOL PROJECT</span><span>TRAILERS STREAM FROM YOUTUBE · FILM INFO: WIKIPEDIA</span></footer><script src="js/movies.js"></script><script src="js/movie-page.js"></script><script>
+/* Select a layout class from viewport size and input capabilities only. */
+(function(){
+ const root=document.documentElement;
+ function updateDeviceLayout(){
+  const width=root.clientWidth;
+  const coarse=window.matchMedia('(pointer: coarse)').matches;
+  const noHover=window.matchMedia('(hover: none)').matches;
+  let kind='desktop';
+  if(width<=600)kind='mobile';
+  else if(width<=900||(width<=1024&&coarse))kind='tablet';
+  else if(width>=1600&&noHover)kind='tv';
+  root.dataset.device=kind;
+  root.dataset.input=coarse?'touch-or-remote':'pointer';
+ }
+ updateDeviceLayout();
+ window.addEventListener('resize',updateDeviceLayout,{passive:true});
+ window.matchMedia('(pointer: coarse)').addEventListener?.('change',updateDeviceLayout);
+})();
+</script></body></html>
