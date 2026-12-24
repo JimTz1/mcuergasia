@@ -7,7 +7,7 @@ const [title,year,wikiTitle,videoId]=film;
 document.title=title+' | MCU Archive';$('movie-title').textContent=title;$('movie-year').textContent='MCU FILM · '+year;
 const posterFile=({}); // local poster map is exposed by movies.js below
 const imageName=(window.localPosters||{})[title];
-if(imageName){const img=document.createElement('img');img.src='img/posters/'+imageName;img.alt=title+' poster';$('detail-poster').replaceChildren(img);}
+if(imageName){const img=document.createElement('img');img.src='img/'+imageName;img.alt=title+' poster';$('detail-poster').replaceChildren(img);}
 if(videoId){const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+videoId;frame.title=title+' trailer';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allowFullscreen=true;$('movie-trailer').append(frame);}
 else{const p=document.createElement('p');p.textContent='The trailer is available through YouTube. Use the link below to find the movie trailer.';const a=document.createElement('a');a.className='btn btn-red';a.target='_blank';a.rel='noopener';a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(title+' official trailer');a.textContent='FIND TRAILER ON YOUTUBE ↗';$('movie-trailer').append(p,a);}
 const apiTitle=encodeURIComponent(wikiTitle.replaceAll(' ','_'));
