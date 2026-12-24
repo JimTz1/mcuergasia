@@ -7,7 +7,7 @@ const [title,year,wikiTitle,videoId]=film;
 document.title=title+' | MCU Archive';$('movie-title').textContent=title;$('movie-year').textContent='MCU FILM · '+year;
 const posterFile=({}); // local poster map is exposed by movies.js below
 const imageName=(window.localPosters||{})[title];
-if(imageName){const img=document.createElement('img');img.src='img/'+imageName;img.alt=title+' poster';$('detail-poster').replaceChildren(img);}
+if(imageName){const img=document.createElement('img');img.src=imageName.startsWith('http')?imageName:'img/'+imageName;img.alt=title+' poster';$('detail-poster').replaceChildren(img);}
 if(videoId){const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+videoId;frame.title=title+' trailer';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allowFullscreen=true;$('movie-trailer').append(frame);}
 else{const p=document.createElement('p');p.textContent='A trailer has not been added for this title.';$('movie-trailer').append(p);}
 const apiTitle=encodeURIComponent(wikiTitle.replaceAll(' ','_'));
