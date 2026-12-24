@@ -9,7 +9,11 @@ const posterFile=({}); // local poster map is exposed by movies.js below
 const imageName=(window.localPosters||{})[title];
 if(imageName){const img=document.createElement('img');img.src=imageName.startsWith('http')?imageName:'img/'+imageName;img.alt=title+' poster';$('detail-poster').replaceChildren(img);}
 else if(title==='Thor: The Dark World'){fetch('https://en.wikipedia.org/api/rest_v1/page/summary/Thor:_The_Dark_World').then(r=>r.ok?r.json():Promise.reject()).then(data=>{if(data.thumbnail?.source){const img=document.createElement('img');img.src=data.thumbnail.source;img.alt=title+' poster';$('detail-poster').replaceChildren(img);}}).catch(()=>{});}
-if(videoId){const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+videoId;frame.title=title+' trailer';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allowFullscreen=true;$('movie-trailer').append(frame);}
+if(title==='Avengers: Doomsday'){
+ const player=document.createElement('video');player.controls=true;player.preload='metadata';player.playsInline=true;player.setAttribute('aria-label','Avengers: Doomsday trailer');player.style.width='100%';player.style.aspectRatio='16/9';player.style.background='#000';
+ const source=document.createElement('source');source.src='video/doomsday.mp4';source.type='video/mp4';player.append(source);player.append(document.createTextNode('Your browser does not support local video playback.'));$('movie-trailer').append(player);
+}
+else if(videoId){const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+videoId;frame.title=title+' trailer';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allowFullscreen=true;$('movie-trailer').append(frame);}
 else{const p=document.createElement('p');p.textContent='A trailer has not been added for this title.';$('movie-trailer').append(p);}
 const apiTitle=encodeURIComponent(wikiTitle.replaceAll(' ','_'));
 fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+apiTitle).then(r=>{if(!r.ok)throw Error('Summary unavailable');return r.json();}).then(data=>{$('movie-description').textContent=data.extract||'A synopsis is not available from the source.';}).catch(()=>$('movie-description').textContent='The synopsis could not be loaded. See the film article linked below.');

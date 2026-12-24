@@ -16,3 +16,18 @@
 .secret-source{display:block;color:#8f9bad;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
 .epilogi a{color:#ff696d;text-decoration:underline}
 .trailer-player{max-width:760px;margin:20px 0 28px;padding:16px;background:#111722;border:1px solid #293345}.trailer-player h3{margin:0 0 12px}.trailer-player iframe,.trailer-player video{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}.trailer-player video{height:auto}.trailer-card{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.watch-trailer{padding:10px 16px;border:1px solid #e62429;background:#e62429;color:#fff;font-weight:700;cursor:pointer}.watch-trailer:hover{background:#b91d22}.watch-trailer:focus{outline:2px solid #fff;outline-offset:3px}
+
+/* Responsive layouts for mobile, tablet, desktop and TV browsers */
+.trailer-card iframe,.trailer-card video{display:block;width:100%;max-width:760px;aspect-ratio:16/9;border:0;background:#000}
+.detail-trailer video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+@media (min-width:601px) and (max-width:900px){.movie-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.page-wrap{padding-left:4vw;padding-right:4vw}.section{padding-left:7vw;padding-right:7vw}.site-header{padding-left:4vw;padding-right:4vw;gap:18px}.main-nav{gap:16px}}
+html[data-device="tv"] body{font-size:clamp(17px,1.05vw,22px)}
+html[data-device="tv"] .page-wrap{max-width:1700px;padding-left:5vw;padding-right:5vw}
+html[data-device="tv"] .site-header{padding-left:5vw;padding-right:5vw;min-height:96px}
+html[data-device="tv"] .main-nav{font-size:15px;gap:38px}
+html[data-device="tv"] .movie-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:30px 22px}
+html[data-device="tv"] .movie-info h3{font-size:clamp(22px,1.6vw,30px)}
+html[data-device="tv"] .section{padding-left:8vw;padding-right:8vw}
+html[data-device="tv"] .trailer-card iframe,html[data-device="tv"] .trailer-card video{max-width:1100px}
+html[data-device="tv"] .detail-layout{grid-template-columns:minmax(280px,420px) 1fr;gap:64px}
+@media(max-width:420px){.main-nav{gap:12px;font-size:11px}.brand{font-size:12px}.media-hero{padding:24px!important}.trailer-card{padding:10px!important}.secret-list{padding-left:20px}}
