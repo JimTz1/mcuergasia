@@ -21,6 +21,14 @@
 @media(max-width:600px){
  .trailer-card{position:relative;left:50%;transform:translateX(-50%);margin-left:0;margin-right:0}
 }
+
+/* Center the complete trailer column against the phone viewport, not the indented list text. */
+@media(max-width:600px){
+ .trailer-list{box-sizing:border-box;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:0;padding:0 12px;}
+ .trailer-list>li{box-sizing:border-box;width:100%;padding:0;margin:0 0 28px;}
+ .trailer-card{box-sizing:border-box;position:static;left:auto;transform:none;width:100%;max-width:none;margin:0 auto;padding:12px;}
+ .trailer-card iframe,.trailer-card video{display:block;width:100%;margin:0 auto;}
+}
 </style></head>
 <body><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MCU <span class="brand-muted">ARCHIVE</span></span></a><nav class="main-nav"><a href="index.html">Home</a><a href="reviews.html">Movies</a><a class="active" href="media.html">Media &amp; Timeline</a><a href="https://www.marvel.com/movies" target="_blank" rel="noopener">Marvel ↗</a></nav></header>
 <main class="page-wrap"><section class="media-hero"><p class="eyebrow">WATCH · EXPLORE</p><h1>THE MCU<br><span>IN MOTION.</span></h1><p class="lead">Watch MCU film trailers in chronological release order, then explore the timeline of the cinematic universe.</p></section>
