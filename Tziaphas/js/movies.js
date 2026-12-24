@@ -54,7 +54,7 @@ function render(list){
   const poster=document.createElement('div');poster.className='poster-wrap';
   const fallback=document.createElement('div');fallback.className='poster-fallback';fallback.textContent=title.toUpperCase();poster.append(fallback);
   const posterFile=localPosters[title];
-  if(posterFile){const img=document.createElement('img');img.alt=title+' poster';img.loading='lazy';img.src='../img/'+posterFile;img.onerror=()=>{img.remove();};poster.append(img);fallback.style.display='none';}
+  if(posterFile){const img=document.createElement('img');img.alt=title+' poster';img.loading='lazy';img.src='img/'+posterFile;img.onerror=()=>{img.remove();};poster.append(img);fallback.style.display='none';}
   posterLink.append(poster);
   const info=document.createElement('div');info.className='movie-info';
   const yr=document.createElement('div');yr.className='movie-year';yr.textContent=year;
