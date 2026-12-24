@@ -15,3 +15,4 @@
 .epilogi div p{margin:0 0 8px;color:#c5ccd6;font-size:14px}
 .secret-source{display:block;color:#8f9bad;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
 .epilogi a{color:#ff696d;text-decoration:underline}
+.trailer-player{max-width:760px;margin:20px 0 28px;padding:16px;background:#111722;border:1px solid #293345}.trailer-player h3{margin:0 0 12px}.trailer-player iframe,.trailer-player video{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}.trailer-player video{height:auto}.trailer-card{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.watch-trailer{padding:10px 16px;border:1px solid #e62429;background:#e62429;color:#fff;font-weight:700;cursor:pointer}.watch-trailer:hover{background:#b91d22}.watch-trailer:focus{outline:2px solid #fff;outline-offset:3px}
